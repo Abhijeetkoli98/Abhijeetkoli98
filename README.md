@@ -1,5 +1,5 @@
 # 👨‍💻 About Me:
-• 🎓 B.Tech CSE 1st Year Student at TKIET Warananagar<br>
+• 🎓 B.Tech CSE 2nd Year Student at TKIET Warananagar<br>
 • 💻 Interested in Software Development & Web Development<br>
 • 🚀 Built real-world projects like Employee Management System & E-commerce Website<br>
 • 📚 Currently learning new technologies and improving coding skills<br>
